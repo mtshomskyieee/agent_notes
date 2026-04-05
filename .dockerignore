@@ -1,0 +1,10 @@
+.venv
+__pycache__
+.git
+.pytest_cache
+.mypy_cache
+.ruff_cache
+*.pyc
+.cursor
+open_ai.env
+.env
